@@ -6,4 +6,8 @@
     <string name="serching">Serching</string>
     <string name="mediateka">Mediateka</string>
     <string name="settings">Settings</string>
+    <string name="darkThem">Dark Theme</string>
+    <string name="share">Share</string>
+    <string name="connectSupport">Write to support</string>
+    <string name="userContract">User Contract</string>
 </resources>

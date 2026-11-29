@@ -13,7 +13,8 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:orientation="vertical"
-        android:layout_height="match_parent">
+        android:layout_height="match_parent"
+        android:padding="20dp">
 
     <TextView
             android:id="@+id/textView"
@@ -32,7 +33,7 @@
             android:layout_marginTop="16dp"
             style="@style/AppButtonStyle"
             app:iconGravity="textStart"
-            app:iconSize="24dp"
+            app:iconSize="@dimen/icon_size"
             app:iconTint="@android:color/black"
             app:icon="@drawable/serching"
             android:text="@string/serching" />
@@ -46,7 +47,7 @@
             android:text="@string/mediateka"
             style="@style/AppButtonStyle"
             app:iconGravity="textStart"
-            app:iconSize="24dp"
+            app:iconSize="@dimen/icon_size"
             app:iconTint="@android:color/black"
             app:icon="@drawable/mediateka"
             />
@@ -60,7 +61,7 @@
             android:text="@string/settings"
             style="@style/AppButtonStyle"
             app:iconGravity="textStart"
-            app:iconSize="24dp"
+            app:iconSize="@dimen/icon_size"
             app:icon="@drawable/settings"
             app:iconTint="@android:color/black"/>
 

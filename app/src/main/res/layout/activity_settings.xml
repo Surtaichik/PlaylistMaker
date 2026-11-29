@@ -7,13 +7,13 @@
     android:orientation="vertical"
     android:padding="16dp">
 
-    <!-- Строка 1 -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:gravity="center_vertical"
-        android:layout_marginTop="12dp">
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="30dp">
 
         <Button
             android:id="@+id/btnSettingBack"
@@ -21,6 +21,7 @@
             android:layout_width="48dp"
             android:layout_height="48dp"
             app:iconTint="@android:color/black"
+            app:iconSize="48dp"
             app:icon="@drawable/back"/>
 
         <TextView
@@ -28,95 +29,48 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:textSize="@dimen/text_main"
+            android:textColor="@color/black"
             android:textStyle="bold"
             android:text="@string/settings" />
 
     </LinearLayout>
 
-    <LinearLayout
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/switchThem"
+        android:padding="@dimen/vertical_padding"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:layout_marginTop="12dp">
+        android:text="@string/darkThem" />
 
-        <com.google.android.material.switchmaterial.SwitchMaterial
-            android:id="@+id/switchThem"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/darkThem" />
-
-    </LinearLayout>
-
-    <LinearLayout
+    <TextView
+        android:id="@+id/textShare"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
+        android:padding="@dimen/vertical_padding"
+        android:textColor="@android:color/black"
+        android:background="?attr/selectableItemBackground"
         android:gravity="center_vertical"
-        android:layout_marginTop="12dp">
+        android:text="@string/share"
+        app:drawableEndCompat="@drawable/share" />
 
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="@string/share"/>
-
-        <Button
-            android:id="@+id/btnShare"
-            app:iconSize="24dp"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            app:iconTint="@android:color/black"
-            style="@style/InvButtonStyle"
-            app:icon="@drawable/share"/>
-
-    </LinearLayout>
-
-    <LinearLayout
+    <TextView
+        android:id="@+id/textSupport"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
+        android:padding="@dimen/vertical_padding"
+        android:textColor="@android:color/black"
         android:gravity="center_vertical"
-        android:layout_marginTop="12dp">
+        android:text="@string/connectSupport"
+        app:drawableEndCompat="@drawable/support" />
 
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="@string/connectSupport"/>
-
-        <Button
-            android:id="@+id/btnSupport"
-            app:iconSize="24dp"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            app:iconTint="@android:color/black"
-            style="@style/InvButtonStyle"
-            app:icon="@drawable/support"/>
-
-    </LinearLayout>
-
-    <LinearLayout
+    <TextView
+        android:id="@+id/textUserContract"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
+        android:padding="@dimen/vertical_padding"
+        android:textColor="@android:color/black"
         android:gravity="center_vertical"
-        android:layout_marginTop="12dp">
+        android:text="@string/userContract"
+        app:drawableEndCompat="@drawable/next" />
 
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="@string/userContract"/>
-
-        <Button
-            android:id="@+id/btnUserContract"
-            app:iconSize="24dp"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            app:iconTint="@android:color/black"
-            style="@style/InvButtonStyle"
-            app:icon="@drawable/next"/>
-
-    </LinearLayout>
 </LinearLayout>

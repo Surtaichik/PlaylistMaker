@@ -12,16 +12,16 @@
         android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:gravity="center_vertical"
-        android:layout_marginTop="12dp"
+        android:layout_marginTop="@dimen/layout_margin"
         android:layout_marginBottom="30dp">
 
         <Button
             android:id="@+id/btnSettingBack"
             style="@style/InvButtonStyle"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
+            android:layout_width="@dimen/icon_big_size"
+            android:layout_height="@dimen/icon_big_size"
             app:iconTint="@android:color/black"
-            app:iconSize="48dp"
+            app:iconSize="@dimen/icon_big_size"
             app:icon="@drawable/back"/>
 
         <TextView

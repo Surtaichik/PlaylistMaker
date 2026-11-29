@@ -6,7 +6,7 @@
     <string name="mediateka">Медиатека</string>
     <string name="settings">Настройки</string>
     <string name="darkThem">Темная тема</string>
-    <string name="share">Поделиться</string>
+    <string name="share">Поделиться приложением</string>
     <string name="connectSupport">Написать в поддержку</string>
     <string name="userContract">Пользовательское соглашение</string>
 </resources>

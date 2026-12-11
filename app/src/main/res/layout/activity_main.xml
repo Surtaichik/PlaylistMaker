@@ -7,7 +7,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/mainBackGround"
+    android:background="@color/yp_blue"
     android:padding="@dimen/padding_main">
 
     <LinearLayout
@@ -16,13 +16,15 @@
         android:layout_height="match_parent"
         android:padding="@dimen/padding_main">
 
-        <TextView
+    <TextView
             android:id="@+id/textView"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginBottom="@dimen/layout_margin"
             android:text="@string/app_name"
-            style="@style/HeadTextStyle" />
+            android:textSize="@dimen/text_main"
+            android:textStyle="bold"
+            android:textColor="@color/white" />
 
         <Button
             android:id="@+id/btnSerch"
@@ -30,7 +32,10 @@
             android:layout_height="0dp"
             android:layout_weight="1"
             android:layout_marginTop="@dimen/layout_margin"
-            style="@style/AppButtonStyle.Icon"
+            style="@style/AppButtonStyle"
+            app:iconGravity="textStart"
+            app:iconSize="@dimen/icon_size"
+            app:iconTint="@android:color/black"
             app:icon="@drawable/serching"
             android:text="@string/serching" />
 
@@ -41,7 +46,10 @@
             android:layout_weight="1"
             android:layout_marginTop="@dimen/layout_margin"
             android:text="@string/mediateka"
-            style="@style/AppButtonStyle.Icon"
+            style="@style/AppButtonStyle"
+            app:iconGravity="textStart"
+            app:iconSize="@dimen/icon_size"
+            app:iconTint="@android:color/black"
             app:icon="@drawable/mediateka"
             />
 
@@ -52,8 +60,11 @@
             android:layout_weight="1"
             android:layout_marginTop="@dimen/layout_margin"
             android:text="@string/settings"
-            style="@style/AppButtonStyle.Icon"
-            app:icon="@drawable/settings" />
+            style="@style/AppButtonStyle"
+            app:iconGravity="textStart"
+            app:iconSize="@dimen/icon_size"
+            app:icon="@drawable/settings"
+            app:iconTint="@android:color/black"/>
 
     </LinearLayout>
 

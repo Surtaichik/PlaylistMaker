@@ -4,13 +4,5 @@
     <color name="white">#FFFFFFFF</color>
     <color name="gray">#AEAFB4</color>
 
-    <color name="mainBackGround">#3772e7</color>
-    <color name="settingsBackGround">#FFFFFFFF</color>
-    <color name="secondBackGround">#FFFFFFFF</color>
-    <color name="settingsSignts">#FF000000</color>
-    <color name="iconsMain">#FF000000</color>
-
-    <color name="serchBack">#E6E8EB</color>
-
-    <color name="greyHint">#AEAFB4</color>
+    <color name="yp_blue">#3772e7</color>
 </resources>

@@ -29,7 +29,6 @@
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
-            android:layout_marginTop="@dimen/layout_margin"
             style="@style/AppButtonStyle.Icon"
             app:icon="@drawable/serching"
             android:text="@string/serching" />
@@ -39,7 +38,6 @@
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
-            android:layout_marginTop="@dimen/layout_margin"
             android:text="@string/mediateka"
             style="@style/AppButtonStyle.Icon"
             app:icon="@drawable/mediateka"
@@ -50,7 +48,6 @@
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
-            android:layout_marginTop="@dimen/layout_margin"
             android:text="@string/settings"
             style="@style/AppButtonStyle.Icon"
             app:icon="@drawable/settings" />

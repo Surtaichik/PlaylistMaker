@@ -9,6 +9,7 @@
     <color name="secondBackGround">#FFFFFFFF</color>
     <color name="settingsSignts">#FF000000</color>
     <color name="iconsMain">#FF000000</color>
+    <color name="tintColor">#AEAFB4</color>
 
     <color name="serchBack">#E6E8EB</color>
 

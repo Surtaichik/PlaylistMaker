@@ -6,6 +6,8 @@
     <color name="settingsSignts">#FFFFFFFF</color>
     <color name="iconsMain">#FFFFFFFF</color>
 
+    <color name="tintColor">#FF000000</color>
+
     <color name="serchBack">#FFFFFFFF</color>
 
     <color name="greyHint">#818C99</color>

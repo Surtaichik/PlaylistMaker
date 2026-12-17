@@ -1,19 +1,11 @@
 package com.example.playlistmaker
 
 import android.annotation.SuppressLint
-import android.content.Intent
 import android.os.Bundle
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.isVisible
-import android.text.Editable
-import android.text.TextWatcher
 import android.widget.EditText
-import android.widget.ImageView
 import androidx.core.widget.addTextChangedListener
-import androidx.core.widget.doOnTextChanged
 import com.example.playlistmaker.Utils.hideKeyboard
 import com.google.android.material.button.MaterialButton
 
@@ -29,8 +21,7 @@ class SerchActivity : AppCompatActivity() {
         val backButton = findViewById<MaterialButton>(R.id.btnSerchBack)
 
         backButton.setOnClickListener {
-            val intent = Intent(this, MainActivity::class.java)
-            startActivity(intent)
+            finish()
         }
 
         searchEditText = findViewById<EditText>(R.id.searchEditText)

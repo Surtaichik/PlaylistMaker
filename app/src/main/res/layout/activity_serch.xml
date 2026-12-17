@@ -32,24 +32,25 @@
 
     </LinearLayout>
 
-    <LinearLayout
+    <FrameLayout
         android:id="@+id/searchContainer"
         android:layout_width="match_parent"
         android:layout_height="@dimen/serching_height"
-        android:layout_marginTop="@dimen/layout_margin"
+        android:layout_marginVertical="@dimen/layout_margin"
+        android:layout_marginHorizontal="@dimen/layout_marginHorizontal"
         android:gravity="center_vertical"
         android:background="@drawable/search_field_background">
 
     <EditText
         android:id="@+id/searchEditText"
-        android:layout_width="0dp"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_gravity="end|center_vertical"
+        android:importantForAutofill="no"
         android:hint="@string/serching"
-        android:layout_weight="1"
         android:drawableStart="@drawable/serching"
         android:drawableTint="@color/tintColor"
-        android:drawablePadding="8dp"
-        android:paddingHorizontal="16dp"
+        android:drawablePadding="12dp"
         style="@style/PlaylistMakerEditText"/>
 
         <Button
@@ -57,12 +58,13 @@
             style="@style/InvButtonStyle"
             android:layout_width="@dimen/serching_btn_weight"
             android:layout_height="@dimen/serching_height"
+            android:layout_gravity="end|center_vertical"
             app:iconTint="@color/tintColor"
             app:iconSize="@dimen/icon_small_size"
             app:icon="@drawable/clear"
             android:visibility="gone"/>
 
-    </LinearLayout>
+    </FrameLayout>
 
 
 </LinearLayout>

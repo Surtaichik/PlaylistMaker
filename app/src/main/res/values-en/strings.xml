@@ -10,4 +10,9 @@
     <string name="share">Share application</string>
     <string name="connectSupport">Write to support</string>
     <string name="userContract">User Contract</string>
+    <string name="share_text">https://practicum.yandex.ru/android-developer/?from=catalog</string>
+    <string name="supportAddress">e-mail@yandex.ru</string>
+    <string name="mailText">Thanks a lot, developers, for a great app!</string>
+    <string name="mailTopic">A message to the developers of the application Playlist Maker</string>
+    <string name="linkUserContract">https://yandex.ru/legal/practicum_offer/en/</string>
 </resources>

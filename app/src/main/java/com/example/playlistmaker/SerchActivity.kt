@@ -6,6 +6,8 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.isVisible
 import android.widget.EditText
 import androidx.core.widget.addTextChangedListener
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
 import com.example.playlistmaker.Utils.hideKeyboard
 import com.google.android.material.button.MaterialButton
 
@@ -44,7 +46,16 @@ class SerchActivity : AppCompatActivity() {
             savedText = savedInstanceState.getString(SEARCH_TEXT_KEY, "")
             searchEditText.setText(savedText)
         }
+
+
+        val recyclerView = findViewById<RecyclerView>(R.id.tracks_recycler)
+        recyclerView.layoutManager = LinearLayoutManager(this,  LinearLayoutManager.VERTICAL, false)
+
+        val trackAdapter = TrackAdapter(mockTracks)
+        recyclerView.adapter = trackAdapter
     }
+
+
 
     override fun onRestoreInstanceState(savedInstanceState: Bundle) {
         super.onRestoreInstanceState(savedInstanceState)

@@ -3,23 +3,32 @@
     <dimen name="text_main">22sp</dimen>
     <dimen name="text_second">22sp</dimen>
     <dimen name="text_size">16sp</dimen>
+    <dimen name="text_small_size">11sp</dimen>
+
     <dimen name="vertical_padding">20dp</dimen>
+    <dimen name="padding_horizontal">8dp</dimen>
+    <dimen name="padding_main">20dp</dimen>
+
     <dimen name="icon_size">24dp</dimen>
     <dimen name="icon_big_size">48dp</dimen>
     <dimen name="icon_middle_size">24dp</dimen>
     <dimen name="icon_small_size">16dp</dimen>
 
     <dimen name="layout_margin">8dp</dimen>
+    <dimen name="layout_margin_top">14dp</dimen>
     <dimen name="layout_marginHorizontal">16dp</dimen>
+    <dimen name="layout_margin_left">13dp</dimen>
 
-    <dimen name="padding_horizontal">8dp</dimen>
-
+    <dimen name="cornerExtraSmall">2dp</dimen>
     <dimen name="cornerSmall">8dp</dimen>
     <dimen name="cornerBig">16dp</dimen>
 
-    <dimen name="padding_main">20dp</dimen>
-
     <dimen name="serching_height">36dp</dimen>
     <dimen name="serching_btn_weight">40dp</dimen>
+    <dimen name="track_image_size">45dp</dimen>
+
+    cornerExtraSmall
+    <dimen name="track_view_height">61dp</dimen>
+
 
 </resources>
